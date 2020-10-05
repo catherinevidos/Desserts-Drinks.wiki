@@ -15,7 +15,7 @@ Finish user auth if not finished
 * Integrating Google maps - Adel
 * Build skeleton login page/theme selection buttons/demo user - Catherine
 * Splash page - Jon
-* Seeding sample data - 2 subway lines + their respective stops - Rachana
+* Seeding sample data - 2 subway lines (1, 2, 3 trains & 4, 5, 6) + their respective stops - Rachana
 
 # Day 2
 
