@@ -1,9 +1,12 @@
 ## Group Members & Work Breakdown
 
-Catherine Vidos - Team Lead
-Adel Qudsi - Flex
-Rachana Vishwanath - Backend Lead
-Jonathan Calixto - Frontend Lead
+* Catherine Vidos - Team Lead
+
+* Adel Qudsi - Flex
+
+* Rachana Vishwanath - Backend Lead
+
+* Jonathan Calixto - Frontend Lead
 
 # Day 1
 
