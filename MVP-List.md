@@ -13,3 +13,9 @@
 * Ratings and comments: 
 
 * productionREADME
+
+## BONUS Features
+
+* Place orders - using the Yelp API, access menu, place items in "cart" that would represent an order during user's journey
+
+* Switching themes after initial choice was selected
